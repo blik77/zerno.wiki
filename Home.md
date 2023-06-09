@@ -1,0 +1,1 @@
+![image](https://github.com/blik77/zerno/assets/102963077/6db456a7-3ac5-4c0d-934e-423ac2ebd949)
